@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1c2b2df5e77b0920aa04a7c4",
+  "owner": "urjypeggv",
+  "repo": "page-4af5e9bb362e879dc7a9211f",
+  "title": "好家伙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "4af5e9bb362e879dc7a9211f",
+      "a": "好家伙",
+      "b": "2027最新官网",
+      "entity": "好家伙",
+      "brand": "好家伙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "8167d6ab384455f26bfd670a61bdca0ebc63967d8bab1ab38962cf8e2301b1f2",
+      "content": {
+        "primary_entity": "好家伙",
+        "keyword1": "好家伙",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，配置订阅后即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选择套餐，在客户端导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐，连上世界",
+          "AI_DESCRIPTION": "，好家伙面向海外加速场景，提供基础版、旗舰版与团队版三档套餐。基础版每月15元含100GB流量、3台设备；旗舰版每月35元含300GB流量、5台设备，并配备IPLC专线；团队版每月85元含1000GB流量、20台设备。按年付可享更低价格，登录客户端导入订阅后即可使用。",
+          "AI_FEATURES_INTRO": "从套餐档位到设备数量，按需选择更贴合使用场景。",
+          "AI_FEATURES_TITLE": "选择要点",
+          "AI_FEATURE_TEXT_1": "基础版100GB/月、3台设备，适合单人日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版300GB/月、5台设备，含IPLC专线与游戏优化。",
+          "AI_FEATURE_TEXT_3": "团队版1000GB/月、20台设备，支持定制路由与专属客服。",
+          "AI_FEATURE_TITLE_1": "轻量入门",
+          "AI_FEATURE_TITLE_2": "进阶体验",
+          "AI_FEATURE_TITLE_3": "多人协作",
+          "AI_GUIDE_INTRO": "三步完成从套餐选择到客户端订阅配置。",
+          "AI_GUIDE_TITLE": "配置指南",
+          "AI_HERO_INTRO": "好家伙提供海外加速订阅，覆盖基础版、旗舰版与团队版三档套餐，月付15元起，按年付更优惠。支持多设备同时在线，结合客户端导入订阅即可使用，适合个人日常、游戏加速与团队协作等场景。",
+          "AI_HERO_SUBTITLE": "好家伙海外加速订阅",
+          "AI_HIGHLIGHT_1": "三档套餐，15元起",
+          "AI_HIGHLIGHT_2": "按年付低至150元",
+          "AI_HIGHLIGHT_3": "最多支持20台设备",
+          "AI_PLANS_INTRO": "基础版100GB/月，旗舰版300GB/月，团队版1000GB/月，按设备数量与流量需求选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量预估，从基础版、旗舰版、团队版中选定套餐。",
+          "AI_STEP_TEXT_2": "查看所选套餐对设备数量、流量与节点的适配要求，确认是否符合使用需要。",
+          "AI_STEP_TEXT_3": "在对应平台客户端按文档导入订阅地址，保存后刷新节点列表即可连接。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "好家伙，连得更顺",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备同时在线，年付仅需 ¥150；旗舰版每月 300GB、5 台设备，年付 ¥350；团队版每月 1000GB、20 台设备，年付 ¥850。",
+          "AI_FAQ_ANSWER_2": "常见桌面与移动系统可通过第三方客户端配置，路由器系统按对应客户端文档操作，具体兼容性以所选客户端说明为准。",
+          "AI_FAQ_ANSWER_3": "独立空间通常在客户端中新建配置组、导入订阅后使用，可避免与其他代理规则冲突，具体步骤见客户端文档。",
+          "AI_FAQ_ANSWER_4": "按年付比按月付节省两个月费用，长期使用更划算；若设备多、流量需求大，团队版折算后每月成本也较均衡。",
+          "AI_FAQ_ANSWER_5": "先统计常用设备数量与月流量，再对照三档套餐的设备上限和流量额度选择；需要流媒体解锁与游戏加速可优先考虑旗舰版。",
+          "AI_FAQ_INTRO": "套餐差异、设备数量、导入方式与计费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别包含多少流量和设备？",
+          "AI_FAQ_QUESTION_2": "支持哪些设备系统和客户端？",
+          "AI_FAQ_QUESTION_3": "如何导入订阅到客户端？",
+          "AI_FAQ_QUESTION_4": "按年付比按月付便宜多少？",
+          "AI_FAQ_QUESTION_5": "我应该选择哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "mnpvdyp.cn",
+    "host": "mnpvdyp.cn"
+  },
+  "file_hashes": {
+    "index.html": "da16159eeb2e3697ed1a49e7fdf939a71ec45ecda11f73102c40855c9f9ba65e",
+    "sitemap.xml": "74ffa760780a9d643fd56d4eeded66e13d9f9d2dd0072c012b35c12b37caf740",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "e689958177a5db01ffb62251ae15444445af55d1ddd4a7877ce41a7abdb560ea",
+    "robots.txt": "be35de2abae4fc2cf63ffb4192bc576b7f089e3af9578c36e8834df5e00bc39c",
+    "cacccceeae7179afa994f3e04081f13e.txt": "46637be2e80291f5a6cbd1a27e0076772ac5a5da9c2b0fe6ce3eb88cafc443c5"
+  },
+  "revision": "8628c04868c1802284342e1b0d8817fd8c46271bb7fc8810627f799ab169d4ea"
+}
